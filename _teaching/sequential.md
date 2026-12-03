@@ -16,18 +16,13 @@ Sequential Learning course for Master 2 Mathématiques de l'Aléatoire & MathIA.
 Courses are every Tuesday, 2pm-5pm in room 1A12, starting from September 29, until December 15th. There is no course on December 8th.
 
 <div style="border: 1px solid #ccc; padding: 12px; border-radius: 6px;">
-  Last lecture (October 24th): we stopped at the end of Lecture 6.
+  Next lecture will be December 15th (no course on December 8th).
 </div>
-
-<p style="color : Red">Next lecture (December 1st) will be on Polytechnique campus, building 106, room 20.01.</p>
 
 
 ## Course Evaluation
 - 1 homework (20%)
 - 1 final written exam (80%)
-
-The homework is available [here](https://eboursier.github.io/files/sequential_course/homework.pdf). It is due on November 25. 
-
 
 <p style="color : Red">Each student is allowed a single handwritten, two-sides, cheatsheet for the exam. Exam will be on January 5th at 2pm in room 0A4.</p>
 
@@ -46,6 +41,9 @@ The homework is available [here](https://eboursier.github.io/files/sequential_co
 - [Correction of sheet n°1](https://eboursier.github.io/files/sequential_course/correction_sheet1.pdf)
 - [Exercise sheet n°2](https://eboursier.github.io/files/sequential_course/exercises_sheet2.pdf) (lectures 5 to 8)
 - [Correction of sheet n°2](https://eboursier.github.io/files/sequential_course/correction_sheet2.pdf)
+
+- [Homework](https://eboursier.github.io/files/sequential_course/homework.pdf)
+- [Homework correction](https://eboursier.github.io/files/sequential_course/homework_correction.pdf)
 
 ## Bibliographic Resources
 
