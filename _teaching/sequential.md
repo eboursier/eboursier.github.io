@@ -16,7 +16,7 @@ Sequential Learning course for Master 2 Mathématiques de l'Aléatoire & MathIA.
 Courses are every Tuesday, 2pm-5pm in room 1A12, starting from September 29, until December 15th. There is no course on December 8th.
 
 <div style="border: 1px solid #ccc; padding: 12px; border-radius: 6px;">
-  Next lecture will be December 15th (no course on December 8th).
+  Next lecture is December 15th (no course on December 8th) in room 1A12 at Institut Mathématique d'Orsay.
 </div>
 
 
