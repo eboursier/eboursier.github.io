@@ -7,6 +7,6 @@ date: 2026-05-26
 excerpt: ''
 pubtype: 'conference'
 category: 'training_dynamics'
-venue: 'NeurIPS 2026'
+venue: 'NeurIPS 2026 (spotlight)'
 author: 'J. Town, E. Boursier, B. Lewis, M. Englert, R. Lazic'
 ---
