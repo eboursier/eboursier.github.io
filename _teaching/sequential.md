@@ -37,6 +37,8 @@ Courses are every Tuesday, 2pm-5pm in room 1A12, starting from September 29, unt
 - [Lecture 7](https://eboursier.github.io/files/sequential_course/lecture_7.pdf) (contextual linear bandits)
 - [Lecture 8](https://eboursier.github.io/files/sequential_course/lecture_8.pdf) (pure exploration)
 
+## Exercises and Homework
+
 - [Exercise sheet n°1](https://eboursier.github.io/files/sequential_course/exercises_sheet1.pdf) (lectures 1 to 4)
 - [Correction of sheet n°1](https://eboursier.github.io/files/sequential_course/correction_sheet1.pdf)
 - [Exercise sheet n°2](https://eboursier.github.io/files/sequential_course/exercises_sheet2.pdf) (lectures 5 to 8)
@@ -44,6 +46,11 @@ Courses are every Tuesday, 2pm-5pm in room 1A12, starting from September 29, unt
 
 - [Homework](https://eboursier.github.io/files/sequential_course/homework.pdf)
 - [Homework correction](https://eboursier.github.io/files/sequential_course/homework_correction.pdf)
+
+## Previous exams
+
+- [2024/2025](https://eboursier.github.io/files/sequential_course/partiel_2024.pdf)
+- [2025/2026](https://eboursier.github.io/files/sequential_course/partiel_2025.pdf)
 
 ## Bibliographic Resources
 
