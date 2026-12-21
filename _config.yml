@@ -99,6 +99,8 @@ publication_category:
     title: 'Online Learning'
   multiagent:
     title: 'Multi-agent Learning'
+  MARL:
+    title: 'Multi-agent MDP'
   other:
     title: 'Others'
 
