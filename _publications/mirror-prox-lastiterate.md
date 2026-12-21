@@ -7,5 +7,5 @@ date: 2026-12-18
 excerpt: ''
 pubtype: 'preprint'
 category: 'MARL'
-author: A. Guillou, E. Boursier, A. Durmus, E. Moulines, A. Ocello'
+author: 'A. Guillou, E. Boursier, A. Durmus, E. Moulines, A. Ocello'
 ---
